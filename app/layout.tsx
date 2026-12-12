@@ -4,11 +4,11 @@ import { GeistMono } from 'geist/font/mono';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Mahmoud Salem - Software Engineer',
+  title: 'Mahmoud Mohamed - Software Engineer',
   description:
     'Software engineer in Cairo building production web apps with React, Next.js and Python. Projects, experience and contact.',
   openGraph: {
-    title: 'Mahmoud Salem - Software Engineer',
+    title: 'Mahmoud Mohamed - Software Engineer',
     description:
       'Software engineer in Cairo building production web apps with React, Next.js and Python.',
     type: 'website',

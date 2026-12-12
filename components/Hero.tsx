@@ -26,7 +26,7 @@ export default function Hero() {
             <h1 className="mt-6 text-[2.6rem] font-medium leading-[0.98] tracking-[-0.045em] text-ink sm:text-6xl lg:text-[4.4rem]">
               Mahmoud
               <br />
-              Salem
+              Mohamed
             </h1>
 
             <p className="mt-7 max-w-[46ch] text-base leading-relaxed text-muted sm:text-lg">

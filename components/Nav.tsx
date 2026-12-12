@@ -15,7 +15,7 @@ export default function Nav() {
           href="#top"
           className="font-mono text-[11px] uppercase tracking-[0.18em] text-ink transition-colors hover:text-accent"
         >
-          M. Salem
+          M. Mohamed
         </a>
         <ul className="flex items-center gap-5 sm:gap-7">
           {items.map((item) => (

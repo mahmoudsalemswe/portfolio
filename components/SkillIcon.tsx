@@ -2,7 +2,7 @@ import type { ReactNode } from 'react';
 import { skillIcons } from '@/lib/skillIcons';
 
 /**
- * Marks for the stack tiles.
+ * Shared marks for the stack tiles and project cards.
  *
  * Brand logos come from simple-icons as filled path data. The concepts that
  * have no logo of their own are drawn here as line glyphs in the same 24 box
@@ -16,6 +16,10 @@ const glyphs: Record<string, ReactNode> = {
       <path d="M4 9h11.5m0 0-3-3m3 3-3 3" />
       <path d="M20 15H8.5m0 0 3-3m-3 3 3 3" />
     </>
+  ),
+  // Open book for research.
+  'LLM research': (
+    <path d="M12 6.5C9.5 4.3 6.2 4.2 3 5.5v13c3.2-1.3 6.5-1.2 9 1 2.5-2.2 5.8-2.3 9-1v-13c-3.2-1.3-6.5-1.2-9 1Zm0 0v13" />
   ),
   // Database cylinder.
   SQL: (
@@ -73,22 +77,26 @@ const glyphs: Record<string, ReactNode> = {
   ),
 };
 
-export default function SkillIcon({ name }: { name: string }) {
-  const path = skillIcons[name];
+const aliases: Record<string, string> = { Tailwind: 'Tailwind CSS', REST: 'REST APIs' };
+
+export default function SkillIcon({ name, small = false }: { name: string; small?: boolean }) {
+  const key = aliases[name] ?? name;
+  const sizeClass = small ? 'size-3 shrink-0' : 'size-4 shrink-0';
+  const path = skillIcons[key];
   if (path) {
     return (
-      <svg viewBox="0 0 24 24" className="h-4 w-4 shrink-0" fill="currentColor" aria-hidden>
+      <svg viewBox="0 0 24 24" className={sizeClass} fill="currentColor" aria-hidden>
         <path d={path} />
       </svg>
     );
   }
 
-  const glyph = glyphs[name];
+  const glyph = glyphs[key];
   if (glyph) {
     return (
       <svg
         viewBox="0 0 24 24"
-        className="h-4 w-4 shrink-0"
+        className={sizeClass}
         fill="none"
         stroke="currentColor"
         strokeWidth={1.7}

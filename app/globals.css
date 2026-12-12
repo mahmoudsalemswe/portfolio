@@ -56,6 +56,22 @@
     transform: none;
   }
 
+  .project-card {
+    container-type: inline-size;
+  }
+
+  .project-skills {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+  }
+
+  @container (min-width: 360px) {
+    .project-skills {
+      display: flex;
+      flex-wrap: wrap;
+    }
+  }
+
   .stack-tiles > * {
     opacity: 0;
     transform: translateY(10px);

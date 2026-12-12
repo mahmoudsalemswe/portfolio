@@ -37,7 +37,7 @@ export default function Page() {
         <div className="mt-12 grid gap-4 sm:grid-cols-2">
           {projects.map((project, i) => (
             <Reveal key={project.name} delay={i * 70}>
-              <article className="group flex h-full flex-col rounded-xl border border-white/[0.07] bg-surface p-6 transition-colors duration-300 hover:border-accent/30 sm:p-7">
+              <article className="project-card group flex h-full flex-col rounded-xl border border-white/[0.07] bg-surface p-6 transition-colors duration-300 hover:border-accent/30 sm:p-7">
                 <div className="mb-5 overflow-hidden rounded-lg border border-white/[0.08] bg-black/40">
                   <img
                     src={project.image}
@@ -57,13 +57,14 @@ export default function Page() {
 
                 <p className="mt-3 text-sm leading-relaxed text-muted">{project.blurb}</p>
 
-                <ul className="mt-6 flex flex-wrap gap-1.5">
+                <ul className="project-skills mt-6 gap-1.5">
                   {project.stack.map((tech) => (
                     <li
                       key={tech}
-                      className="rounded-full border border-white/[0.09] px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.1em] text-muted"
+                      className="inline-flex w-max items-center gap-1 whitespace-nowrap rounded-full border border-white/[0.09] px-2 py-1 font-mono text-[10px] uppercase tracking-[0.08em] text-muted transition-colors duration-300 hover:border-accent/40 hover:text-accent"
                     >
-                      {tech}
+                      <SkillIcon name={tech} small />
+                      <span>{tech}</span>
                     </li>
                   ))}
                 </ul>

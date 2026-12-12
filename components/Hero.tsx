@@ -58,7 +58,7 @@ export default function Hero() {
                 width={heroPortrait.width}
                 height={heroPortrait.height}
                 decoding="async"
-                className="aspect-square w-full rounded-full ring-1 ring-accent/60"
+                className="aspect-square w-full rounded-full ring-1 ring-accent/75"
               />
             </div>
           </div>

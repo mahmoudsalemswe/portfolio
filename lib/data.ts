@@ -115,7 +115,7 @@ export const certs: { name: string; issuer: string; date: string }[] = [
 ];
 
 export const links = {
-  email: 'mahmoudmohameddeveloper@gmail.com',
+  email: 'mahmoud.salem.swe@gmail.com',
   github: 'https://github.com/MahmoudElhefnawyy',
   linkedin: 'https://linkedin.com/in/mahmoud-elhefnawy',
   leetcode: 'https://leetcode.com/u/Mahmoud_Elhefnawy',

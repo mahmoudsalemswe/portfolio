@@ -74,7 +74,7 @@ export const roles: Role[] = [
     org: 'DEPI',
     period: 'Apr 2026 - Jul 2026',
     place: 'Cairo',
-    line: 'Trained 200+ people moving from study into paid work on global remote platforms.',
+    line: 'Trained 1,000+ people moving from study into paid work on global remote platforms.',
   },
   {
     title: 'Programming Instructor',

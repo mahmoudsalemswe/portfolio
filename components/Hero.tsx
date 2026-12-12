@@ -51,14 +51,15 @@ export default function Hero() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="relative mx-auto w-full max-w-[300px] sm:max-w-[320px]">
+            <div className="relative mx-auto w-full max-w-[300px] sm:max-w-[340px] lg:w-[min(100%,340px)]">
               <img
                 src={heroPortrait.src}
                 alt={heroPortrait.alt}
                 width={heroPortrait.width}
                 height={heroPortrait.height}
                 decoding="async"
-                className="aspect-square w-full rounded-full ring-1 ring-accent/75"
+                fetchPriority="high"
+                className="block h-auto w-full rounded-xl ring-1 ring-white/15"
               />
             </div>
           </div>

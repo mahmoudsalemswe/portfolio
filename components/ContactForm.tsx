@@ -5,7 +5,7 @@ import { links } from '@/lib/data';
 
 const ENDPOINT = `https://formsubmit.co/ajax/${links.email}`;
 
-type Status = 'idle' | 'sending' | 'sent' | 'error';
+type Status = 'idle' | 'sending' | 'sent' | 'invalid' | 'error';
 
 const fieldClass =
   'mt-2 w-full rounded-lg border border-white/[0.09] bg-surface px-4 py-3 text-sm text-ink placeholder:text-muted/70 transition-colors duration-300 focus:border-accent/50 focus:outline-none';
@@ -24,7 +24,7 @@ export default function ContactForm() {
     const message = String(data.get('message') ?? '').trim();
 
     if (!name || !email || !message) {
-      setStatus('error');
+      setStatus('invalid');
       return;
     }
 
@@ -113,8 +113,20 @@ export default function ContactForm() {
           {status === 'idle' && <span className="text-muted">Goes straight to my inbox.</span>}
           {status === 'sending' && <span className="text-muted">Sending it now.</span>}
           {status === 'sent' && <span className="text-accent">Sent. I will reply from my own address.</span>}
+          {status === 'invalid' && (
+            <span className="text-[#FF9B8A]">Name, email and a message, all three.</span>
+          )}
           {status === 'error' && (
-            <span className="text-[#FF9B8A]">That did not go through. Fill all three fields, or email me directly.</span>
+            <span className="text-[#FF9B8A]">
+              That did not go through.{' '}
+              <a
+                href={`mailto:${links.email}`}
+                className="text-ink underline decoration-white/25 underline-offset-4 transition-colors duration-300 hover:text-accent hover:decoration-accent"
+              >
+                Email me instead
+              </a>
+              .
+            </span>
           )}
         </p>
       </div>

@@ -22,8 +22,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-7 max-w-[46ch] text-balance text-base leading-relaxed text-muted sm:text-lg">
-              I build production web apps with React, Next.js and Python, and I teach
-              developers how to ship them.
+              I build production web apps with TypeScript, React, Next.js, Node and Postgres, and I teach developers how to ship them.
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4">

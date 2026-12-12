@@ -4,6 +4,7 @@ export type Project = {
   stack: string[];
   href: string;
   linkLabel: string;
+  repositoryHref?: string;
   image: string;
   imageAlt: string;
 };
@@ -24,8 +25,9 @@ export const projects: Project[] = [
     blurb:
       'AI football analytics: match JSON in, player heatmaps, passing accuracy and telemetry out, shipped with CI on Railway.',
     stack: ['React', 'FastAPI', 'Railway', 'GitHub Actions'],
-    href: 'https://github.com/MahmoudElhefnawyy/AI-Football-Analytics-Platform',
-    linkLabel: 'Repository',
+    href: 'https://match-iq.up.railway.app/',
+    linkLabel: 'Visit site',
+    repositoryHref: 'https://github.com/MahmoudElhefnawyy/AI-Football-Analytics-Platform',
     image: '/work/matchiq.jpg',
     imageAlt: 'MatchIQ dashboard: AI-powered match intelligence with a pitch visualisation',
   },

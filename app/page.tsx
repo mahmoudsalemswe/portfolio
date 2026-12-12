@@ -68,17 +68,25 @@ export default function Page() {
                   ))}
                 </ul>
 
-                <a
-                  href={project.href}
-                  target="_blank"
-                  rel="noreferrer noopener"
-                  className="mt-7 inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-ink transition-colors duration-300 group-hover:text-accent"
-                >
-                  {project.linkLabel}
-                  <span aria-hidden className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
-                    &#8599;
-                  </span>
-                </a>
+                <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2">
+                  {[
+                    { href: project.href, label: project.linkLabel },
+                    ...(project.repositoryHref ? [{ href: project.repositoryHref, label: 'Repository' }] : []),
+                  ].map((link) => (
+                    <a
+                      href={link.href}
+                      key={link.href}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-ink transition-colors duration-300 group-hover:text-accent"
+                    >
+                      {link.label}
+                      <span aria-hidden className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
+                        &#8599;
+                      </span>
+                    </a>
+                  ))}
+                </div>
               </article>
             </Reveal>
           ))}

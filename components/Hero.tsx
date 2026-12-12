@@ -21,7 +21,7 @@ export default function Hero() {
               Mohamed
             </h1>
 
-            <p className="mt-7 max-w-[46ch] text-base leading-relaxed text-muted sm:text-lg">
+            <p className="mt-7 max-w-[46ch] text-balance text-base leading-relaxed text-muted sm:text-lg">
               I build production web apps with React, Next.js and Python, and I teach
               developers how to ship them.
             </p>

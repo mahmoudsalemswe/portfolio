@@ -28,7 +28,7 @@ export default function Page() {
       <section id="work" className="shell scroll-mt-20 py-20 sm:py-28">
         <Reveal>
           <SectionHead index="01" title="Selected work" />
-          <p className="mt-4 max-w-[52ch] text-sm leading-relaxed text-muted">
+          <p className="mt-4 max-w-[52ch] text-sm leading-relaxed text-muted min-[390px]:text-balance">
             Four builds that cover the range: server-rendered product frontends, an
             analytics platform with a real backend, and a site for an LLM research company.
           </p>
@@ -55,7 +55,7 @@ export default function Page() {
                   <span className="mono-label pt-1">{String(i + 1).padStart(2, '0')}</span>
                 </div>
 
-                <p className="mt-3 text-sm leading-relaxed text-muted">{project.blurb}</p>
+                <p className="mt-3 text-sm leading-relaxed text-muted min-[390px]:max-sm:text-balance min-[800px]:text-balance">{project.blurb}</p>
 
                 <ul className="project-skills mt-6 gap-1.5">
                   {project.stack.map((tech) => (

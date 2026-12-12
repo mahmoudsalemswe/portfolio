@@ -1,6 +1,7 @@
 import Nav from '@/components/Nav';
 import Hero from '@/components/Hero';
 import Reveal from '@/components/Reveal';
+import ContactForm from '@/components/ContactForm';
 import { certs, links, projects, roles, stack } from '@/lib/data';
 import { skillIcons } from '@/lib/skillIcons';
 
@@ -186,16 +187,20 @@ export default function Page() {
             Building something and need someone who ships, or teaching a team that wants to?
           </p>
           <p className="mt-4 max-w-[46ch] text-sm leading-relaxed text-muted">
-            I read every message. Fastest way in is email.
+            I read every message. Send one below, or email me directly.
           </p>
 
-          <a
-            href={`mailto:${links.email}`}
-            className="mt-9 inline-flex max-w-full items-center gap-2 break-all rounded-full border border-white/[0.14] px-4 py-3 font-mono text-[10px] uppercase tracking-[0.1em] text-ink transition-colors duration-300 hover:border-accent hover:text-accent sm:px-5 sm:text-[11px] sm:tracking-[0.14em]"
-          >
-            {links.email}
-            <span aria-hidden>&#8599;</span>
-          </a>
+          <ContactForm />
+
+          <p className="mt-6 text-sm text-muted">
+            Prefer email?{' '}
+            <a
+              href={`mailto:${links.email}`}
+              className="inline-block break-words text-ink underline decoration-white/20 underline-offset-4 transition-colors duration-300 hover:text-accent hover:decoration-accent"
+            >
+              {links.email}
+            </a>
+          </p>
 
           <div className="mt-14 grid gap-6 border-t border-white/[0.07] pt-8 sm:grid-cols-3">
             {[

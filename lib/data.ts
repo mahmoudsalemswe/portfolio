@@ -120,3 +120,12 @@ export const links = {
   linkedin: 'https://linkedin.com/in/mahmoud-elhefnawy',
   leetcode: 'https://leetcode.com/u/Mahmoud_Elhefnawy',
 };
+
+// The hero portrait. To change it, drop a new file at this path (public/hero/portrait.webp)
+// and update width/height if the pixel size differs.
+export const heroPortrait = {
+  src: '/hero/portrait.webp',
+  alt: 'Mahmoud Mohamed, headshot',
+  width: 600,
+  height: 600,
+};

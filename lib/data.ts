@@ -12,8 +12,8 @@ export const projects: Project[] = [
     blurb:
       'Frontend for a real estate discovery platform: server-rendered listings, multi-criteria search and cached REST calls.',
     stack: ['Next.js', 'TypeScript', 'Tailwind', 'REST'],
-    href: 'https://github.com/MahmoudElhefnawyy',
-    linkLabel: 'More on GitHub',
+    href: 'https://21estates.com/',
+    linkLabel: 'Visit site',
   },
   {
     name: 'MatchIQ',
@@ -28,16 +28,16 @@ export const projects: Project[] = [
     blurb:
       'Training and analytics app for swimmers, with a low-latency FastAPI backend for model inference and CI that enforces lint.',
     stack: ['React', 'TypeScript', 'Tailwind', 'FastAPI'],
-    href: 'https://github.com/MahmoudElhefnawyy',
-    linkLabel: 'More on GitHub',
+    href: 'https://www.devsbase.tech/',
+    linkLabel: 'Visit app',
   },
   {
     name: 'Qorva',
     blurb:
       'Site for an AI research company building hybrid Transformer and Mamba-2 language models from first principles.',
     stack: ['React', 'TypeScript', 'Tailwind', 'LLM research'],
-    href: 'https://github.com/MahmoudElhefnawyy',
-    linkLabel: 'More on GitHub',
+    href: 'https://www.qorva.me/',
+    linkLabel: 'Visit site',
   },
 ];
 

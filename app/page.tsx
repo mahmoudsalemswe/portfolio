@@ -36,6 +36,18 @@ export default function Page() {
           {projects.map((project, i) => (
             <Reveal key={project.name} delay={i * 70}>
               <article className="group flex h-full flex-col rounded-xl border border-white/[0.07] bg-surface p-6 transition-colors duration-300 hover:border-accent/30 sm:p-7">
+                <div className="mb-5 overflow-hidden rounded-lg border border-white/[0.08] bg-black/40">
+                  <img
+                    src={project.image}
+                    alt={project.imageAlt}
+                    width={1024}
+                    height={576}
+                    loading="lazy"
+                    decoding="async"
+                    className="aspect-[16/9] w-full object-cover object-top"
+                  />
+                </div>
+
                 <div className="flex items-start justify-between gap-4">
                   <h3 className="text-lg font-medium tracking-[-0.02em] text-ink">{project.name}</h3>
                   <span className="mono-label pt-1">{String(i + 1).padStart(2, '0')}</span>

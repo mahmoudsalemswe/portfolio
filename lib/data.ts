@@ -4,6 +4,8 @@ export type Project = {
   stack: string[];
   href: string;
   linkLabel: string;
+  image: string;
+  imageAlt: string;
 };
 
 export const projects: Project[] = [
@@ -14,6 +16,8 @@ export const projects: Project[] = [
     stack: ['Next.js', 'TypeScript', 'Tailwind', 'REST'],
     href: 'https://21estates.com/',
     linkLabel: 'Visit site',
+    image: '/work/21estates.jpg',
+    imageAlt: '21estates homepage: property search with a villa hero image',
   },
   {
     name: 'MatchIQ',
@@ -22,6 +26,8 @@ export const projects: Project[] = [
     stack: ['React', 'FastAPI', 'Railway', 'GitHub Actions'],
     href: 'https://github.com/MahmoudElhefnawyy/AI-Football-Analytics-Platform',
     linkLabel: 'Repository',
+    image: '/work/matchiq.jpg',
+    imageAlt: 'MatchIQ dashboard: AI-powered match intelligence with a pitch visualisation',
   },
   {
     name: 'SwimO',
@@ -30,6 +36,8 @@ export const projects: Project[] = [
     stack: ['React', 'TypeScript', 'Tailwind', 'FastAPI'],
     href: 'https://www.devsbase.tech/',
     linkLabel: 'Visit app',
+    image: '/work/swimo.jpg',
+    imageAlt: 'SwimO app: train, track and achieve your swimming goals',
   },
   {
     name: 'Qorva',
@@ -38,6 +46,8 @@ export const projects: Project[] = [
     stack: ['React', 'TypeScript', 'Tailwind', 'LLM research'],
     href: 'https://www.qorva.me/',
     linkLabel: 'Visit site',
+    image: '/work/qorva.jpg',
+    imageAlt: 'Qorva homepage: Intelligence Reimagined',
   },
 ];
 

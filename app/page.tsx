@@ -3,7 +3,7 @@ import Hero from '@/components/Hero';
 import Reveal from '@/components/Reveal';
 import ContactForm from '@/components/ContactForm';
 import { certs, links, projects, roles, stack } from '@/lib/data';
-import { skillIcons } from '@/lib/skillIcons';
+import SkillIcon from '@/components/SkillIcon';
 
 function SectionHead({ index, title }: { index: string; title: string }) {
   return (
@@ -126,31 +126,14 @@ export default function Page() {
                   {group.group}
                 </h3>
                 <ul className="stack-tiles mt-4 grid grid-cols-2 gap-2 border-t border-white/[0.07] pt-4 sm:grid-cols-3 lg:grid-cols-5">
-                  {group.items.map((item, itemIndex) => {
-                    const path = skillIcons[item];
-                    return (
-                      <li key={item} style={{ transitionDelay: `${itemIndex * 35}ms` }}>
-                        <div className="flex h-full min-h-[56px] items-center gap-2.5 rounded-lg border border-white/[0.07] bg-surface px-3 py-2.5 text-muted transition-colors duration-300 hover:border-accent/40 hover:bg-white/[0.03] hover:text-accent">
-                          {path ? (
-                            <svg
-                              viewBox="0 0 24 24"
-                              className="h-4 w-4 shrink-0"
-                              fill="currentColor"
-                              aria-hidden
-                            >
-                              <path d={path} />
-                            </svg>
-                          ) : (
-                            <span
-                              className="h-1.5 w-1.5 shrink-0 rounded-full bg-current opacity-40"
-                              aria-hidden
-                            />
-                          )}
-                          <span className="text-[13px] leading-tight">{item}</span>
-                        </div>
-                      </li>
-                    );
-                  })}
+                  {group.items.map((item, itemIndex) => (
+                    <li key={item} style={{ transitionDelay: `${itemIndex * 35}ms` }}>
+                      <div className="flex h-full min-h-[56px] items-center gap-2.5 rounded-lg border border-white/[0.07] bg-surface px-3 py-2.5 text-muted transition-colors duration-300 hover:border-accent/40 hover:bg-white/[0.03] hover:text-accent">
+                        <SkillIcon name={item} />
+                        <span className="text-[13px] leading-tight">{item}</span>
+                      </div>
+                    </li>
+                  ))}
                 </ul>
               </div>
             </Reveal>

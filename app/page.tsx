@@ -204,7 +204,7 @@ export default function Page() {
 
       <footer className="border-t border-white/[0.06]">
         <div className="shell flex flex-wrap items-center justify-between gap-3 py-7">
-          <p className="mono-label">Mahmoud Mohamed Ibrahim &copy; 2026</p>
+          <p className="mono-label">Mahmoud Salem &copy; 2026</p>
           <p className="mono-label">Next.js / Tailwind / React Three Fiber</p>
         </div>
       </footer>

@@ -2,6 +2,7 @@ import Nav from '@/components/Nav';
 import Hero from '@/components/Hero';
 import Reveal from '@/components/Reveal';
 import { certs, links, projects, roles, stack } from '@/lib/data';
+import { skillIcons } from '@/lib/skillIcons';
 
 function SectionHead({ index, title }: { index: string; title: string }) {
   return (
@@ -115,7 +116,7 @@ export default function Page() {
           <SectionHead index="03" title="Stack" />
         </Reveal>
 
-        <div className="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 space-y-10">
           {stack.map((group, i) => (
             <Reveal key={group.group} delay={i * 60}>
               <div>
@@ -123,12 +124,32 @@ export default function Page() {
                   <span className="inline-block h-1 w-1 rounded-full bg-accent" aria-hidden />
                   {group.group}
                 </h3>
-                <ul className="mt-4 space-y-2 border-t border-white/[0.07] pt-4">
-                  {group.items.map((item) => (
-                    <li key={item} className="text-sm text-muted">
-                      {item}
-                    </li>
-                  ))}
+                <ul className="stack-tiles mt-4 grid grid-cols-2 gap-2 border-t border-white/[0.07] pt-4 sm:grid-cols-3 lg:grid-cols-5">
+                  {group.items.map((item, itemIndex) => {
+                    const path = skillIcons[item];
+                    return (
+                      <li key={item} style={{ transitionDelay: `${itemIndex * 35}ms` }}>
+                        <div className="flex h-full min-h-[56px] items-center gap-2.5 rounded-lg border border-white/[0.07] bg-surface px-3 py-2.5 text-muted transition-colors duration-300 hover:border-accent/40 hover:bg-white/[0.03] hover:text-accent">
+                          {path ? (
+                            <svg
+                              viewBox="0 0 24 24"
+                              className="h-4 w-4 shrink-0"
+                              fill="currentColor"
+                              aria-hidden
+                            >
+                              <path d={path} />
+                            </svg>
+                          ) : (
+                            <span
+                              className="h-1.5 w-1.5 shrink-0 rounded-full bg-current opacity-40"
+                              aria-hidden
+                            />
+                          )}
+                          <span className="text-[13px] leading-tight">{item}</span>
+                        </div>
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             </Reveal>

@@ -101,12 +101,16 @@ export default function ContactForm() {
         <button
           type="submit"
           disabled={status === 'sending'}
+          aria-busy={status === 'sending'}
           className="inline-flex items-center gap-2 rounded-full bg-accent px-5 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-[#0A0A0B] transition-opacity duration-300 hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
         >
+          {status === 'sending' && <span aria-hidden className="cf-spinner" />}
           {status === 'sending' ? 'Sending' : 'Send message'}
-          <span aria-hidden className="transition-transform duration-300 group-hover:-translate-y-0.5">
-            &#8599;
-          </span>
+          {status !== 'sending' && (
+            <span aria-hidden className="transition-transform duration-300 group-hover:-translate-y-0.5">
+              &#8599;
+            </span>
+          )}
         </button>
 
         <p aria-live="polite" className="text-sm leading-relaxed">

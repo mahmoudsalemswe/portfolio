@@ -95,3 +95,38 @@
     transition: none;
   }
 }
+
+/* Submit-button spinner: a thin arc drawn from the button's own text colour,
+   sized to the label so it sits inside the button without shifting the layout. */
+.cf-spinner {
+  width: 11px;
+  height: 11px;
+  flex: none;
+  border-radius: 9999px;
+  border: 1.5px solid currentColor;
+  border-top-color: transparent;
+  animation: cf-spin 720ms linear infinite;
+}
+
+@keyframes cf-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes cf-pulse {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cf-spinner {
+    border-top-color: currentColor;
+    animation: cf-pulse 1.6s ease-in-out infinite;
+  }
+}
